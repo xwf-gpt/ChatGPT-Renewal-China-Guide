@@ -1,12 +1,14 @@
 # 2026 ChatGPT 续费教程：国内如何续费 Plus、Pro 和 Codex？
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 ChatGPT Plus、Pro 到期后，部分国内用户会遇到银行卡无法支付、原付款方式失效，或者不知道应该提前续费还是到期后再开通的问题。
 
 没有海外信用卡、不想研究虚拟卡或礼品卡，可以通过爱续费查看当前可办理的 ChatGPT Plus、Pro、Codex 方案。爱续费当前页面提供相关自助续费服务，并说明操作过程无需提供账号密码。
 
 国内自助续费入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ## 一、续费前先检查会员状态
 
@@ -31,7 +33,7 @@ ChatGPT Plus、Pro 到期后，部分国内用户会遇到银行卡无法支付�
 打开自助续费页面：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 进入页面后，查看当前可选择的 ChatGPT Plus、Pro 或 Codex 相关方案。
@@ -129,4 +131,4 @@ ChatGPT 续费不应该只看价格，还要关注：
 
 ChatGPT Plus、Pro、Codex 国内自助续费入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
